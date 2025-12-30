@@ -13,7 +13,7 @@ const Footer = () => {
         <div className='footer_left'>
             <div className='nav-logo'>
                 <img src={logo} alt=""/>
-                <p>SHOPING</p>
+                <p>SHOPPING</p>
             </div> 
        <div className='left_text'>
         <span>You Can follow us on below platforms</span>
